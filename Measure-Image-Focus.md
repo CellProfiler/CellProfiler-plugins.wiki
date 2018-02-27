@@ -1,5 +1,7 @@
 # CellProfiler Microscope Image Focus Module Instructions 
-**The implementation of this plugin is described in and the URL for this page ("https://github.com/CellProfiler/CellProfiler-plugins/blob/master/measureimagefocus_README.md") is linked from this paper: Yang, S. J.; Berndl, M. & Ando, D. M. et al. (2018), "Assessing microscope image focus quality with deep learning", BMC Bioinformatics, in press.**
+The implementation of this plugin is described in and the URL for this page ("https://github.com/CellProfiler/CellProfiler-plugins/blob/master/measureimagefocus_README.md") is linked from this paper: 
+
+_Yang, S. J.; Berndl, M. & Ando, D. M. et al. (2018), "Assessing microscope image focus quality with deep learning", BMC Bioinformatics, in press._
 
 # Install
 ## OS X
@@ -38,8 +40,8 @@ Not yet supported because the only Tensorflow package available on Windows uses 
 1. In CellProfiler, Click "Images" and drag in images of interest [1] 
 2. Edit > Add Module > Measurement > MeasureImageFocus 
 3. Click on the module and in the module window choose Image > DNA (or name of image of interest) 
-4a. To test module on a single image, click “Test Mode” and then click the step button or 
-4b. "Analyze Images" to run module on all images
+4. To test module on a single image, click “Test Mode” and then click the step button or 
+5. "Analyze Images" to run module on all images
 
 Note: the first time it's run, this module needs to download the model/weights, which can take a while.
 
