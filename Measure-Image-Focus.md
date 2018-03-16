@@ -29,7 +29,7 @@ cellprofiler --plugins-directory MYDIR/CellProfiler-plugins
 
 ### From DMG
 
-Not yet supported. Integration will come after the release of CellProfiler 3.0.
+Not yet supported.
 
 ## Windows
 
