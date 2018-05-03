@@ -1,5 +1,5 @@
 # CellProfiler Microscope Image Focus Module Instructions 
-The implementation of this plugin is described in and the URL for this page ("https://github.com/CellProfiler/CellProfiler-plugins/blob/master/measureimagefocus_README.md") is linked from this paper: 
+The implementation of this plugin is described in and the URL for this page is linked from this paper: 
 
 _Yang, S. J., Berndl, M., Ando, D. M., Barch, M., Narayanaswamy, A. , Christiansen, E., Hoyer, S., Roat, C., Hung, J., Rueden, C. T., Shankar, A., Finkbeiner, S., & and Nelson, P. (2018). Assessing microscope image focus quality with deep learning. BMC Bioinformatics, 19(1)._ [[PDF](http://rdcu.be/I5cE)]
 
