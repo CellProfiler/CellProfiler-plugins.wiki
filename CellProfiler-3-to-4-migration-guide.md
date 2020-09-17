@@ -52,6 +52,8 @@ In general, these are in the top folder of core/setting
 
 `cellprofiler.setting.Measurement` -> `cellprofiler_core.setting.Measurement`
 
+`cellprofiler.setting.SettingsGroup` -> `cellprofiler_core.setting.SettingsGroup`
+
 ### Settings that are now part of the choice sections
 `cellprofiler.setting.Choice` -> `cellprofiler_core.setting.choice.Choice`
 
@@ -80,6 +82,11 @@ In general, these are in the top folder of core/setting
 `cellprofiler.setting.ImageNameSubscriber` -> `cellprofiler_core.setting.subscriber.ImageSubscriber`
 
 `cellprofiler.setting.ObjectNameSubscriber` -> `cellprofiler_core.setting.subscriber.LabelSubscriber`
+
+### Other
+`cellprofiler.setting.DoSomething` -> `cellprofiler_core.setting.do_something.DoSomething`
+
+`cellprofiler.setting.RemoveSettingButton` -> `cellprofiler_core.setting.do_something.RemoveSettingButton`
 
 # Other libraries
 
