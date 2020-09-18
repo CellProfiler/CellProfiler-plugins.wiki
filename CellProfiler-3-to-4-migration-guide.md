@@ -2,7 +2,7 @@ _(This guide is currently under construction)_
 
 CellProfiler 4.0 is our first Python3 release and has a number of under-the-hood changes, which means upgrading CellProfiler 3 pipelines to CellProfiler 4 will require some updates to your plugins to work nicely in the new systems.
 
-The CellProfiler team may upgrade plugins from CellProfiler3.X to 4.X from time to time as we need them, but we do **not** guarantee maintenance of modules here in the plugins repository - that is the ultimate responsibility of the author.  If you work to update a plugin from 3.X to 4.X, we encourage you to contribute your updated version back here to the repository, and/or to add to this guide to help others migrate modules more easily!
+The CellProfiler team has performed a preliminary migration of CellProfiler3 plugins to CellProfiler4- these may be found in the CellProfiler4_AutoConvert folder.  Note that these have not been verified to be completely migrated, nor to run- only plugins in the top folder of the repository should be considered fully CellProfiler4-compatible.  Our team may complete the upgrade of plugins from CellProfiler3.X to 4.X from time to time as we have time and/or need them, but we do **not** guarantee maintenance of modules here in the plugins repository - that is the ultimate responsibility of the author.  If you work to finish updating a plugin from 3.X to 4.X, we encourage you to contribute your updated version back here to the repository, and/or to add to this guide to help others migrate modules more easily!
 
 # Python2 to Python3
 
