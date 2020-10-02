@@ -28,7 +28,6 @@ At minimum, you will commonly need to upgrade the following imports
 
 `cellprofiler.workspace` -> `cellprofiler_core.workspace`
 
-## cellprofiler_core.setting
 The `setting` library underwent perhaps the biggest outward-facing change in the 3->4 migration.  Settings are now arranged in sections.
 We provide here a non-comprehensive list of setting updates.  
 
@@ -87,6 +86,21 @@ In general, these are in the top folder of core/setting
 `cellprofiler.setting.DoSomething` -> `cellprofiler_core.setting.do_something.DoSomething`
 
 `cellprofiler.setting.RemoveSettingButton` -> `cellprofiler_core.setting.do_something.RemoveSettingButton`
+
+## cellprofiler_core.module.Module
+`upgrade_setting` method dropped 'from_matlab' from it's signature:
+Old:
+```
+    def upgrade_settings(self,setting_values,variable_revision_number,
+                         module_name,from_matlab):
+    -> return setting_values, variable_revision_number, from_matlab
+```
+New:
+```
+    def upgrade_settings(self,setting_values,variable_revision_number,
+                         module_name):
+    -> return setting_values, variable_revision_number
+```
 
 # Other libraries
 
