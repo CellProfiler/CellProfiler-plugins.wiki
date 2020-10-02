@@ -88,7 +88,7 @@ In general, these are in the top folder of core/setting
 `cellprofiler.setting.RemoveSettingButton` -> `cellprofiler_core.setting.do_something.RemoveSettingButton`
 
 ## cellprofiler_core.module.Module
-`upgrade_setting` method dropped 'from_matlab' from it's signature:
+`upgrade_setting` method dropped 'from_matlab' from it's signature:  
 Old:
 ```
     def upgrade_settings(self,setting_values,variable_revision_number,
