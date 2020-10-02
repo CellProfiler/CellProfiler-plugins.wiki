@@ -102,6 +102,17 @@ New:
     -> return setting_values, variable_revision_number
 ```
 
+# Other details
+## Module classes need to have the same name as their .py file
+In CP4 the `module` class does not only need to subclass form Module but also needs to have the same name as the .py file it is defined in.  Upper/lowercase is ignored.
+
+Otherwise there will be an error:
+```
+    raise ValueError(
+        "Could not find cellprofiler_core.module.Module class in %s" % m.__file__
+    )
+```
+
 # Other libraries
 
 You may encounter syntax changes in other libraries you use, such as numpy, skimage, etc.  Please refer to those packages' own guides to migrate that functionality.
